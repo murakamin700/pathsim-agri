@@ -1,0 +1,282 @@
+README.md
+
+# PathSim-Agri
+
+Crop Growth Toolbox for PathSim
+
+PathSim-Agri is a lightweight crop growth simulation toolbox for PathSim and PathView.
+
+The toolbox provides modular crop growth blocks for simulating crop development, canopy growth, biomass production, and yield formation from daily weather data.
+
+Current implementation focuses on a rice growth model based on a process-oriented approach.
+
+---
+
+## Overview
+
+PathSim-Agri is designed to:
+
+- Simulate crop growth using daily weather data
+- Support visual model construction in PathView
+- Provide reusable crop model blocks
+- Facilitate research, education, and model prototyping
+
+The model follows the classical crop growth process:
+
+1. Phenological development
+2. Canopy development
+3. Radiation interception
+4. Biomass accumulation
+5. Yield formation
+
+## Model Scope
+
+PathSim-Agri simulates potential crop growth under non-limiting conditions.
+
+The current implementation does not explicitly represent yield-reducing factors such as:
+
+- Water stress
+- Nitrogen deficiency
+- Pest and disease damage
+- Lodging
+- Heat stress
+- Cold stress
+
+Therefore, simulated yield should be interpreted as potential yield rather than actual farm yield.
+
+
+---
+
+## Workflow
+
+![alt text](\docs\images\workflow.png)
+
+The standard crop growth workflow is:
+
+```text
+WeatherSource
+      │
+      ├──→ GDD_DVS ──→ LAI
+      │                  │
+      └────────→ APAR
+                    ↓    │
+              GDD_DVS ───┘
+                    ↓
+                 SimYield
+```
+
+### Main Components
+
+| Block | Function |
+|---------|---------|
+| WeatherSource | Reads daily weather data |
+| GDD_DVS | Phenology simulation |
+| LAI | Leaf area development |
+| APAR | Absorbed PAR calculation |
+| SimYield | Biomass and yield formation |
+
+---
+
+## Features
+
+- Weather-driven crop simulation
+- Growing Degree Day (GDD) phenology
+- Development Stage (DVS) estimation
+- Leaf Area Index (LAI) simulation
+- Absorbed PAR (APAR) calculation
+- Biomass accumulation
+- Yield prediction
+- Modular block architecture
+- PathView integration
+- CSV weather data support
+
+---
+
+## Installation
+
+### Clone Repository
+
+```bash
+pip install git+https://github.com/murakamin700/pathsim-agri.git
+
+```
+
+### Install PathSim-Agri
+
+To use crop growth blocks as a runtime library:
+
+```bash
+pip install -e .
+
+or
+
+python -m pip install -e . 
+
+``` 
+The -e option installs PathSim-Agri in editable mode, allowing the latest source code to be used immediately.
+
+After installation, crop growth blocks are available
+from the PathSim-Agri runtime library.
+
+## Quick Start
+
+See:
+- docs/tutorial.md
+- docs/block_reference.md
+- docs/theory.md
+
+
+### Open PathView Model
+
+
+examples/pathview_graph.pvm
+```
+Open the model in PathView and run the simulation.
+```
+
+## Theory
+
+The crop growth model consists of five modules:
+
+### 1. Phenology
+
+Development rate is determined from Growing Degree Days (GDD).
+
+```
+Temperature → GDD → DVS
+```
+
+### 2. Canopy Development
+
+Leaf Area Index (LAI) is estimated as a function of crop development stage.
+
+### 3. Radiation Interception
+
+Absorbed photosynthetically active radiation (APAR) is calculated from:
+
+```
+Solar Radiation × Light Interception
+```
+
+### 4. Biomass Production
+
+Biomass accumulation is estimated from APAR.
+
+### 5. Yield Formation
+
+Final yield is derived from biomass and harvest index relationships.
+
+For details, see:
+
+```text
+docs/theory.md
+```
+
+---
+
+## Input Data
+
+### Example Weather File
+
+```text
+examples/met_data_2021s.csv
+```
+
+Example:
+
+```csv
+Date,Tmean,SolarRad
+2021/4/1,14.5,19.41
+2021/4/2,14.8,19.88
+```
+
+### Required Variables
+
+| Variable | Description |
+|-----------|-------------|
+| Date | Observation date |
+| Temperature | Daily mean temperature |
+| Solar Radiation | Daily solar radiation |
+
+---
+
+## Example Files
+
+```text
+examples/
+├── met_data_2021s.csv
+└── pathview_graph.pvm
+```
+
+---
+
+## Documentation
+
+Detailed documents are available in:
+
+```text
+docs/
+├── tutorial.md
+├── theory.md
+└── block_reference.md
+```
+
+### Tutorial
+
+Step-by-step introduction for new users.
+
+### Theory
+
+Mathematical and biological background.
+
+### Block Reference
+
+Detailed specification of each simulation block.
+
+---
+
+## Validation
+
+The implementation was validated against the original Excel-based crop growth model.
+
+The following outputs were compared:
+
+- Phenology
+- LAI
+- APAR
+- Biomass
+- Yield
+
+Simulation results were confirmed to be consistent with reference spreadsheet calculations.
+
+---
+
+## Citation
+
+If you use PathSim-Agri in research, please cite:
+
+```text
+Murakami, N.
+PathSim-Agri: Crop Growth Toolbox for PathSim.
+GitHub Repository.
+```
+
+You may also include a `CITATION.cff` file for GitHub citation support.
+
+---
+
+## License
+
+MIT License
+
+See the LICENSE file for details.
+
+---
+
+## Acknowledgements
+
+This project was developed to support crop growth modeling,
+process-based simulation research, and educational applications
+using PathSim and PathView.
+````
+
