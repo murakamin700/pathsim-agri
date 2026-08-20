@@ -333,7 +333,7 @@ These features can be implemented as independent PathSim blocks while preserving
 
 # Figure 1. Model Structure
 
-images/pathview_graph.png
+![alt text](/docs/images/workflow.png)
 
 *Workflow structure of the pathsim-agri crop growth model implemented in PathView.*
 
