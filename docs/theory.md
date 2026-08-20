@@ -68,7 +68,6 @@ where:
 ### Development Stage (DVS)
 
 The daily increase in development stage is:
-
 $$
 \Delta DVS_t =
 \begin{cases}
@@ -77,12 +76,15 @@ $$
 0 & DVS \ge 2
 \end{cases}
 $$
+
 and
+
 $$
 DVS_{t+1}
 =
 DVS_t+\Delta DVS_t
 $$
+
 where:
 | Parameter | Description |
 |------------|------------|
