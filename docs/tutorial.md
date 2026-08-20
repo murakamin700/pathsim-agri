@@ -49,21 +49,22 @@ Available crop growth blocks include:
 - APAR
 - SimYield
 
-images/pathview_palette.png
+
+![alt text](/docs/images/pathview_palette.png)
+
 
 ## 4. Opening Example Models
 
 Sample PathView models are provided in:
 
-examples/pathview_graph.pvm
+examples\pathview_graph.pvm
 
 1. Start PathView
 2. Select File → Open
 3. Open examples/pathview_graph.pvm
 4. Click Run
 
-images/open_pvm.png
-
+![alt text](/docs/images/open_pvm.png)
 
 
 
