@@ -83,7 +83,8 @@ Calculates crop development stage (DVS) using Growing Degree Days (GDD).
 | Port | Variable | Description |
 |------|----------|-------------|
 | 0 | DVS | Development stage |
-| 1 | GDD | Growing degree days |
+| 1 | dDVS | Daily development  stage |
+| 2 | GDD | Growing degree days |
 
 ### Parameters
 
