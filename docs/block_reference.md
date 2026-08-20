@@ -10,7 +10,7 @@ For installation and model construction, see:
 
 # Standard Workflow
 
-![Workflow](images/workflow
+![alt text](/docs/images/workflow.png)
 
 The standard PathSim-Agri workflow consists of:
 WeatherSource
@@ -32,7 +32,7 @@ WeatherSource
 ---
 ## WeatherSource
 
-images/weatherSource.png
+![alt text](/docs/images/Weather Source.png)
 
 ### Purpose
 
@@ -66,7 +66,7 @@ This block has no input ports.
 
 ## GDD_DVS
 
-images/GDD_DVS.png
+![alt text](/docs/images/GDD_DVS.png)
 
 ### Purpose
 
@@ -110,7 +110,8 @@ Calculates crop development stage (DVS) using Growing Degree Days (GDD).
 
 ## LAI
 
-![LAI](images/LAI.pngurpose
+
+!![alt text](/docs/images/LAI.png)
 
 Simulates crop canopy development through Leaf Area Index (LAI).
 
@@ -146,7 +147,7 @@ Simulates crop canopy development through Leaf Area Index (LAI).
 
 ## APAR
 
-images/APAR.png
+![alt text](/docs/images/APAR.png)
 
 ### Purpose
 
@@ -158,12 +159,14 @@ Calculates Absorbed Photosynthetically Active Radiation (APAR).
 |------|----------|
 | 0 | LAI |
 | 1 | Solar Radiation |
+| 2 | Photosynthetic efficiency coefficient|
 
 ### Outputs
 
 | Port | Variable |
 |------|----------|
 | 0 | APAR |
+| 1 | fPAR |
 
 ### Parameters
 
@@ -194,7 +197,7 @@ $$
 
 ## SimYield
 
-images/SimYield.png
+![alt text](/docs/images/SimYield.png)
 
 ### Purpose
 
