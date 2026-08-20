@@ -49,7 +49,7 @@ Therefore, simulated yield should be interpreted as potential yield rather than 
 
 ## Workflow
 
-![alt text](\docs\images\workflow.png)
+![alt text](/docs/images/workflow.png)
 
 The standard crop growth workflow is:
 
