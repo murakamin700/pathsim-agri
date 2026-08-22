@@ -51,31 +51,21 @@ Development progresses according to accumulated thermal time.
 A simple thermal time model is used:
 
 $$
-
 GDD_t =
-\max\left(
+\max \left(
 0,
 \min(\bar{T}_t,T_u)-T_b
 \right)
 $$
 
-<!--
-$$\
-GDD_t =\
-\max \left(\
-0,\
-\min(\bar T_t,T_u)-T_b\
-\right)\
-$$\
--->
-
 where:
 
 | Symbol | Description |
-|----------|-------------|
-| $\bar T_t$ | Daily mean temperature |
+|---------|-------------|
+| $\bar{T}_t$ | Daily mean temperature |
 | $T_b$ | Base temperature |
 | $T_u$ | Upper temperature threshold |
+
 
 ### Development Stage (DVS)
 
