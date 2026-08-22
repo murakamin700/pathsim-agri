@@ -49,13 +49,25 @@ Development progresses according to accumulated thermal time.
 
 ### Growing Degree Days (GDD)
 A simple thermal time model is used:
+
 $$
+
 GDD_t =
-\max \left(
+\max\left(
 0,
-\min(\bar T_t,T_u)-T_b
+\min(\bar{T}_t,T_u)-T_b
 \right)
 $$
+
+<!--
+$$\
+GDD_t =\
+\max \left(\
+0,\
+\min(\bar T_t,T_u)-T_b\
+\right)\
+$$\
+-->
 
 where:
 
