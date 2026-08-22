@@ -66,10 +66,39 @@ where:
 | $T_b$ | Base temperature |
 | $T_u$ | Upper temperature threshold |
 
-
-### Development Stage (DVS)
+#### Development Stage (DVS)
 
 The daily increase in development stage is:
+
+$$
+\Delta DVS_t =
+\begin{cases}
+\dfrac{GDD_t}{TT_{veg}} & DVS < 1 \\
+\dfrac{GDD_t}{TT_{rep}} & 1 \le DVS < 2 \\
+0 & DVS \ge 2
+\end{cases}
+$$
+
+$$
+DVS_{t+1}
+=
+DVS_t+\Delta DVS_t
+$$
+
+where:
+
+| Parameter | Description |
+|-----------|-------------|
+| $TT_{veg}$ | Thermal time from transplanting to heading |
+| $TT_{rep}$ | Thermal time from heading to maturity |
+
+
+The simulation terminates at:
+
+$$
+DVS = 2.0
+$$
+
 
 $$
 \Delta DVS_t =
