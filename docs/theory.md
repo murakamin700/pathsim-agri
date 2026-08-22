@@ -70,6 +70,7 @@ where:
 ### Development Stage (DVS)
 
 The daily increase in development stage is:
+
 $$
 \Delta DVS_t =
 \begin{cases}
@@ -79,7 +80,6 @@ $$
 \end{cases}
 $$
 
-and
 
 $$
 DVS_{t+1}
@@ -93,14 +93,17 @@ where:
 | $TT_{veg}$ | Thermal time from transplanting to heading |
 | $TT_{rep}$ | Thermal time from heading to maturity |
 The simulation terminates at:
+
 $$
 DVS = 2.0
 $$
+
 ---
 # 2. Canopy development 
 Leaf Area Index (LAI) determines canopy size and radiation interception.
 ## Pre-heading Growth
 LAI follows a logistic growth function:
+
 $$
 LAI_t=
 \begin{cases}
@@ -125,32 +128,38 @@ where:
 ## Post-heading Senescence
 
 After heading:
+
 $$
 LAI_{t+1}^{(post)}
 =
 LAI_t^{(post)}
 \exp(-r_{sen}\Delta DVS_t)
 $$
+
 where:
 | Parameter | Description |
 |------------|-------------|
 | $r_{sen}$ | Senescence coefficient |
 
 For the simplified model:
+
 $$
 LAI = 0
 \quad (DVS > 2)
 $$
+
 ---
 # 3. Radiation Interception
 Crop growth depends on absorbed photosynthetically active radiation (APAR).
 Approximately 48% of incoming solar radiation is assumed to be photosynthetically active radiation (PAR):
+
 $$
 PAR = 0.48 \times SolarRadiation
 $$
 
 ### Beer’s Law
 Fraction of absorbed PAR:
+
 $$
 fPAR
 =
@@ -163,6 +172,7 @@ where:
 | $k$ | Light extinction coefficient |
 
 ### Absorbed PAR
+
 $$
 APAR
 =
@@ -177,7 +187,6 @@ Typical values of:
 
 $$
 k = 0.5\sim0.7
-
 $$
 
 for rice canopies
@@ -189,6 +198,7 @@ Daily biomass accumulation is calculated using a Radiation Use Efficiency (RUE) 
 
 ### Temperature Response Function (Optional)
 In advanced implementations:
+
 $$
 g_T=
 \begin{cases}
@@ -205,6 +215,7 @@ g_T=
 & \bar T \ge T_c
 \end{cases}
 $$
+
 where:
 | Parameter | Description |
 |------------|-------------|
@@ -212,11 +223,13 @@ where:
 | $T_c$ | Critical temperature |
 
 The default implementation often sets:
+
 $$
 g_T = 1.0
 $$
 
 ### Daily Biomass Increment
+
 $$
 \Delta W_t
 =
@@ -224,7 +237,9 @@ $$
 \times APAR_t
 \times g_T
 $$
+
 Cumulative biomass:
+
 $$
 W_{t+1}
 =
@@ -244,17 +259,20 @@ Maintenance respiration is implicitly included in the RUE coefficient.
 Yield is estimated using the **Harvest Index (HI)** concept.
 
 ## Before Heading
+
 $$
 HI=0
 $$
 
 ## After Heading
+
 $$
 HI_t
 =
 \frac{HI_{max}}
 {1+\exp[-c(DVS_t-d)]}
 $$
+
 where:
 | Parameter | Description |
 |------------|-------------|
@@ -263,6 +281,7 @@ where:
 | $d$ | DVS midpoint |
 
 ### Yield at Maturity
+
 $$
 Yield
 =
