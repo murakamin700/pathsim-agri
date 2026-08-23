@@ -195,17 +195,10 @@ In advanced implementations:
 $$
 g_T=
 \begin{cases}
-0,
-& \bar T \le T_b
-\\
-\dfrac{\bar T-T_b}{T_{opt}-T_b},
-& T_b < \bar T < T_{opt}
-\\
-\dfrac{T_c-\bar T}{T_c-T_{opt}},
-& T_{opt}<\bar T<T_c
-\\
-0,
-& \bar T \ge T_c
+0 & \bar{T} \le T_b \\
+\dfrac{\bar{T}-T_b}{T_{opt}-T_b} & T_b < \bar{T} < T_{opt} \\
+\dfrac{T_c-\bar{T}}{T_c-T_{opt}} & T_{opt} < \bar{T} < T_c \\
+0 & \bar{T} \ge T_c
 \end{cases}
 $$
 
@@ -259,8 +252,7 @@ $$
 ## After Heading
 
 $$
-HI_t
-=
+HI_t=
 \frac{HI_{max}}
 {1+\exp[-c(DVS_t-d)]}
 $$
@@ -275,8 +267,7 @@ where:
 ### Yield at Maturity
 
 $$
-Yield
-=
+Yield=
 HI_{mat}
 \times W_{mat}
 $$
