@@ -79,13 +79,11 @@ $$
 \end{cases}
 $$
 
-
 $$
 DVS_{t+1}
 =
 DVS_t+\Delta DVS_t
 $$
-
 
 where:
 
