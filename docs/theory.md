@@ -112,7 +112,7 @@ LAI_t=
 {1+e^{-a(DVS_t-b)}}
 &
 DVS < 1
-\\[8pt]
+\\
 LAI_t^{(post)}
 &
 DVS \ge 1
