@@ -129,9 +129,7 @@ where:
 After heading:
 
 $$
-LAI_{t+1}^{(post)}
-=
-LAI_t^{(post)}
+LAI_{t+1}^{(post)}=LAI_t^{(post)}
 \exp(-r_{sen}\Delta DVS_t)
 $$
 
@@ -160,9 +158,7 @@ $$
 Fraction of absorbed PAR:
 
 $$
-fPAR
-=
-1-\exp(-k \cdot LAI)
+fPAR=1-\exp(-k \cdot LAI)
 $$
 
 where:
@@ -173,9 +169,7 @@ where:
 ### Absorbed PAR
 
 $$
-APAR
-=
-PAR \times fPAR
+APAR=PAR \times fPAR
 $$
 
 where:
@@ -230,8 +224,7 @@ $$
 ### Daily Biomass Increment
 
 $$
-\Delta W_t
-=
+\Delta W_t=
 \varepsilon_{PAR}
 \times APAR_t
 \times g_T
@@ -240,10 +233,10 @@ $$
 Cumulative biomass:
 
 $$
-W_{t+1}
-=
+W_{t+1}=
 W_t+\Delta W_t
 $$
+
 where:
 | Parameter | Description |
 |------------|-------------|
