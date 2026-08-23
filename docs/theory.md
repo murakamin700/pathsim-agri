@@ -80,9 +80,7 @@ $$
 $$
 
 $$
-DVS_{t+1}
-=
-DVS_t+\Delta DVS_t
+DVS_{t+1}=DVS_t+\Delta DVS_t
 $$
 
 where:
