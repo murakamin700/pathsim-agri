@@ -343,3 +343,18 @@ These features can be implemented as independent PathSim blocks while preserving
 
 *Workflow structure of the pathsim-agri crop growth model implemented in PathView.*
 
+## Scientific Basis
+
+The PathSim-Agri rice model is based on a simplified process-based crop growth framework integrating:
+
+- thermal-time driven phenology (DVS)
+- canopy light interception using Beer–Lambert's law
+- biomass accumulation using radiation use efficiency (RUE)
+- grain yield estimation through harvest index (HI)
+
+Key references:
+
+1. Monteith, J.L. (1977). Climate and the Efficiency of Crop Production in Britain. Philos. Trans. R. Soc. Lond. B.
+2. Bouman, B.A.M. et al. (2001). ORYZA2000: Modeling Lowland Rice. IRRI.
+3. Goudriaan, J., and van Laar, H.H. (1994). Modelling Potential Crop Growth Processes.
+4. Donald, C.M., and Hamblin, J. (1976). The Biological Yield and Harvest Index of Cereals as Agronomic and Plant Breeding Criteria.
