@@ -118,12 +118,31 @@ The -e option installs PathSim-Agri in editable mode, allowing the latest source
 After installation, crop growth blocks are available
 from the PathSim-Agri runtime library.
 
+
+## Using pathsim-Agri.py in PathView
+### Important Note
+Unlike the built-in PathSim-Chem library, PathSim-Agri is currently distributed as an external toolbox.
+After installing the package, you may need to load the toolbox in PathView before the agricultural blocks become available.
+
+## Loading the Toolbox in PathView
+### Method  (Recommended): Load from File
+
+1. Start PathView.
+![alt text](./docs/images/step%201.png)
+2. Open:
+![alt text](./docs/images/step%20２.png)
+3. Add Toolbox From File
+![alt text](./docs/images/step%203.png)
+
+
+
+
 ## Quick Start
 
 See:
-- docs/tutorial.md
-- docs/block_reference.md
-- docs/theory.md
+- [tutorial](./docs/tutorial.md)
+- [block_reference](./docs/block_reference.md)
+- [theory](./docs/theory.md)
 
 
 ### Open PathView Model
