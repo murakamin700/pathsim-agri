@@ -128,15 +128,15 @@ After installing the package, you may need to load the toolbox in PathView befor
 ## Loading the Toolbox in PathView
 ### Method  (Recommended): Load from File
 
-1. Start PathView.
+### Start PathView.
 ![alt text](./docs/images/step%201.png)
 
 
-2. Open:
+### Open:
 ![alt text](./docs/images/step%20２.png)
 
 
-3. Add Toolbox From File
+### Add Toolbox From File
 ![alt text](./docs/images/step%203.png)
 
 
