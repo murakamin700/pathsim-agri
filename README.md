@@ -56,13 +56,14 @@ The standard crop growth workflow is:
 ```text
 WeatherSource
       │
-      ├──→ GDD_DVS ──→ LAI
-      │                  │
-      └────────→ APAR
-                    ↓    │
-              GDD_DVS ───┘
-                    ↓
-                 SimYield
+      ├──────→ GDD_DVS ──→ 
+      │            ↓     │             
+      │           LAI    │
+      │            ↓     │
+      └────────→ APAR    │
+                   ↓     │
+             SimYield ───┘
+                                    
 ```
 
 ### Main Components
@@ -129,8 +130,12 @@ After installing the package, you may need to load the toolbox in PathView befor
 
 1. Start PathView.
 ![alt text](./docs/images/step%201.png)
+
+
 2. Open:
 ![alt text](./docs/images/step%20２.png)
+
+
 3. Add Toolbox From File
 ![alt text](./docs/images/step%203.png)
 
