@@ -103,21 +103,7 @@ Launch PathView and open:
 examples/pathview_graph.pvm
 ```
 
-The workflow should appear similar to the following:
 
-```text
-WeatherSource
-     │
-     ├──→ GDD_DVS ──→ LAI
-     │                 │
-     └──────────→ APAR
-                       │
-           DVS ────────┘
-                       ↓
-                   SimYield
-```
-
-This workflow reproduces a complete crop growth simulation.
 
 ## 7. Understanding the Blocks
 

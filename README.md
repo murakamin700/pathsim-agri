@@ -132,7 +132,7 @@ After installing the package, you may need to load the toolbox in PathView befor
 ![alt text](./docs/images/step%201.png)
 
 
-### Open:
+### Open
 ![alt text](./docs/images/step%20２.png)
 
 
