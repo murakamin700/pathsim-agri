@@ -1,21 +1,25 @@
-MIT License
+PathSim-Agri - Copyright and License Notice (Draft)
 
-Copyright (c) 2026 murakamin700
+Copyright (c) 2026 National Agriculture and Food Research rganization (NARO)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+All rights reserved.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Status of this software
+PathSim-Agri is an independently developed Python package that uses PathSim as an external dependency, including by importing and subclassing PathSim classes. PathSim source code is not included in this project.
+PathSim-Agri's original source code is not released under the MIT License or any other open-source license at this time. No permission to use, copy, modify, distribute, sublicense, sell, or otherwise exploit PathSim-Agri is granted by this notice alone.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Permission and authorized use
+Any use, access, copying, modification, distribution, or commercial exploitation of PathSim-Agri requires permission under terms separately approved by NARO.
+NARO may consider no-fee permission for individual agricultural producers using the software themselves for learning or farming activities, subject to the necessary approval. Access for designated development collaborators is likewise subject to separately approved conditions.
+Redistribution to third parties, incorporation into paid services, and use by organizations or businesses may require separate permission and may be subject to fees. No such permission is granted by this notice.
+3. Third-party dependency: PathSim
+PathSim is developed by Milan Rother and is available under the MIT License. PathSim's MIT License governs PathSim itself, not the original code of PathSim-Agri. Users must comply with the applicable PathSim license terms when obtaining, using, or redistributing PathSim. See:
+https://github.com/pathsim/pathsim/blob/master/LICENSE.txt
+
+4. Future licensing
+NARO may consider publishing PathSim-Agri under an open-source license in the future, subject to rights clearance and formal authorization. No such release or license is granted by this notice.
+
+5. Disclaimer
+To the extent permitted by applicable law, PathSim-Agri is provided without warranties of any kind, except as expressly stated in a separately executed license agreement. Liability and support obligations, if any, are governed by the applicable agreement and law.
+IMPORTANT: This is a proposed notice for review, not an approved NARO license.
+Confirm copyright ownership, authorized license terms, and approval procedures with NARO's intellectual property office before sharing code with others.
