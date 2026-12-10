@@ -290,6 +290,24 @@ You may also include a `CITATION.cff` file for GitHub citation support.
 
 ## License
 
+**PathSim-Agri (this project)**
+
+PathSim-Agri is a separate Python package that imports and subclasses PathSim components. The PathSim source code is not included in this project.
+
+PathSim-Agri's original code is **not currently licensed under MIT or another open-source license**. It has not been publicly released. Rights ownership and permission for use, modification, redistribution, and commercial exploitation are to be confirmed and authorized by the National Agriculture and Food Research Organization (NARO). No general license to PathSim-Agri's original code is granted by this README.
+
+Provision to individual agricultural producers for their own learning or farming activities, and access by selected development collaborators, are subject to separately approved terms. GitHub access does not itself authorize redistribution or commercial use. Third-party redistribution, paid services, or organizational/commercial use may require separate authorization and may be subject to fees, depending on the approved terms.
+
+**PathSim (external dependency)**
+
+PathSim, developed by Milan Rother, is a separate project under the MIT License. Its license permits commercial use, modification, and redistribution, subject to its conditions including retention of copyright and license notices. Importing or subclassing PathSim does not automatically apply its MIT License to PathSim-Agri's original code. See the [PathSim LICENSE](https://github.com/pathsim/pathsim/blob/master/LICENSE.txt).
+
+**Future release**
+
+An open-source release of PathSim-Agri, potentially under MIT, may be considered after the necessary rights clearance and NARO approval. Until a PathSim-Agri-specific license is formally approved, the MIT License for PathSim must not be interpreted as permission to use or redistribute PathSim-Agri's original code.
+
+---
+
 MIT License
 
 See the LICENSE file for details.
